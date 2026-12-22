@@ -85,7 +85,7 @@
     if (!voile.hidden && (e.key === "Escape" || e.key === "Tab")) { e.preventDefault(); if (e.key === "Escape") fermer(); }
   });
 
-  document.querySelectorAll(".fiche.carte figure.cadre img").forEach(function (img) {
+  document.querySelectorAll(".fiche.carte figure.cadre img, .carte-article figure.cadre img").forEach(function (img) {
     img.tabIndex = 0;
     img.setAttribute("role", "button");
     img.setAttribute("aria-label", textes.agrandir + " : " + img.alt);

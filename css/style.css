@@ -289,8 +289,8 @@ p { margin: 0 0 1em; text-wrap: pretty; }
 .carrousel.seule .carrousel-commandes { display: none; }
 
 /* Plein écran au clic sur une carte : contour vert en transparence */
-.fiche.carte figure.cadre img { cursor: zoom-in; }
-.fiche.carte figure.cadre img:focus-visible { outline: 3px solid var(--or); outline-offset: 3px; }
+.fiche.carte figure.cadre img, .carte-article figure.cadre img { cursor: zoom-in; }
+.fiche.carte figure.cadre img:focus-visible, .carte-article figure.cadre img:focus-visible { outline: 3px solid var(--or); outline-offset: 3px; }
 .plein-ecran {
   position: fixed; inset: 0; z-index: 1000;
   display: flex; justify-content: center; align-items: center;
