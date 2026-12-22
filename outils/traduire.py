@@ -255,7 +255,6 @@ ARTICLES = [
  ('class="surtitre">Infographies<', 'class="surtitre">Infographics<', 'class="surtitre">Infografiche<'),
  ('class="surtitre">Entretien<', 'class="surtitre">Interview<', 'class="surtitre">Intervista<'),
  ('class="surtitre">Culture<', 'class="surtitre">Culture<', 'class="surtitre">Cultura<'),
- (">À la une<", ">Featured<", ">In primo piano<"),
 ]
 
 PROJETS = [

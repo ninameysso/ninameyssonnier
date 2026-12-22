@@ -326,21 +326,7 @@ figure.manquante { display: none; }
 .date { font-size: .98rem; font-style: italic; color: var(--gris); margin: .1rem 0 0; }
 .date:empty { display: none; }
 
-/* À la une */
-.une { padding: 4.5rem 0 5rem; border-bottom: 1.5px solid var(--encre); }
-.une-bandeau {
-  font-family: var(--titres); color: var(--brique); font-size: 1.05rem; letter-spacing: .08em;
-  margin: 0 0 2rem; display: flex; align-items: center; gap: 1rem;
-}
-.une-bandeau::after { content: ""; flex: 1; border-top: 1px solid var(--brique); }
-.une-grille { display: grid; grid-template-columns: minmax(0, 3fr) minmax(0, 2fr); gap: clamp(2.5rem, 5vw, 4.5rem); align-items: center; }
-.une figure { margin: 0; }
-.une figure img { border: 1.5px solid var(--vert); width: 100%; }
-.une h2 { font-size: clamp(1.5rem, 2.6vw, 2.1rem); color: var(--vert); margin-bottom: 1.3rem; }
-.une .support { font-size: 1.05rem; line-height: 1.5; }
-.une .bouton { margin-top: 1.8rem; }
-
-/* Les autres articles, par année */
+/* Les articles, par année */
 .annee {
   display: grid; grid-template-columns: 10rem minmax(0, 1fr); gap: 3rem;
   padding: 4.5rem 0 5rem; border-bottom: 1.5px solid var(--encre);
@@ -352,7 +338,7 @@ figure.manquante { display: none; }
 }
 .grille-articles {
   display: grid; grid-template-columns: repeat(auto-fill, minmax(270px, 1fr));
-  gap: 4rem 3.5rem;
+  gap: 4rem 3.5rem; align-items: start;
 }
 .carte-article {
   display: flex; flex-direction: column;
@@ -361,6 +347,9 @@ figure.manquante { display: none; }
 .carte-article h3 { font-size: 1.22rem; line-height: 1.35; margin-bottom: 1rem; }
 .carte-article .bouton { margin-top: auto; align-self: flex-start; font-size: .98rem; }
 .carte-article .date { margin-bottom: 1.5rem; }
+.carte-article > .support:last-of-type { margin-bottom: 1.5rem; }
+.carte-article figure { margin: 0 0 1.1rem; }
+.carte-article figure img { border: 1.5px solid var(--vert); width: 100%; }
 
 /* ---------- Pied de page ---------- */
 .pied { border-top: 1.5px solid var(--encre); margin-top: 0; }
@@ -453,11 +442,6 @@ figure.manquante { display: none; }
   .fiche.carte .conteneur > figure, .fiche.carte .carrousel, .fiche.carte .interactive { margin-bottom: 1rem; }
   .fiche.carte .texte { font-size: .97rem; }
   .fiche.carte h2 { font-size: 1.2rem; }
-  .une { padding: 2rem 0 2.5rem; }
-  .une-grille { grid-template-columns: 1fr; gap: 1.4rem; }
-  .une-texte { text-align: center; }
-  .une-bandeau { justify-content: center; }
-  .une-bandeau::before { content: ""; flex: 1; border-top: 1px solid var(--brique); }
   .annee { grid-template-columns: 1fr; gap: 1.2rem; padding: 2.5rem 0; }
   .annee-titre { position: static; font-size: 2.2rem; text-align: center; }
   .grille-articles { gap: 2.5rem; }
