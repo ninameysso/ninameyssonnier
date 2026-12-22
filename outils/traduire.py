@@ -249,7 +249,6 @@ ARTICLES = [
  (">1er avril 2026<", ">1 April 2026<", ">1° aprile 2026<"),
  (">26 février 2026<", ">26 February 2026<", ">26 febbraio 2026<"),
  (">4 décembre 2025<", ">4 December 2025<", ">4 dicembre 2025<"),
- ('class="surtitre">Carte<', 'class="surtitre">Map<', 'class="surtitre">Mappa<'),
  ('class="surtitre">Cartes<', 'class="surtitre">Maps<', 'class="surtitre">Mappe<'),
  ('class="surtitre">Infographie<', 'class="surtitre">Infographic<', 'class="surtitre">Infografica<'),
  ('class="surtitre">Infographies<', 'class="surtitre">Infographics<', 'class="surtitre">Infografiche<'),
