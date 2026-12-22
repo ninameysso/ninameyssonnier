@@ -8,7 +8,7 @@
   var blocs = Array.prototype.slice.call(document.querySelectorAll(
     ".accroche, .apropos-visuel > div, .poste, .parcours h3, .competences > div, " +
     ".encart .etroit, .titre-page, .fiche .texte > *, .fiche .conteneur > h2, " +
-    ".article .conteneur > :not(figure):not(.carrousel):not(.interactive), .contact"
+    ".une-bandeau, .une-texte > *, .annee-titre, .carte-article, .contact"
   ));
   blocs.forEach(function (b) { b.classList.add("encre"); });
 
